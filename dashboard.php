@@ -10,7 +10,7 @@ include './db.php';
 <html lang="en">
 <head>
 	<meta charset="UTF-8">
-	<title>E-commerce Dashboard</title>
+	<title>E-commerce Dashboard new</title>
 	<link rel="stylesheet" href="./blogs/dashboard.css">
 </head>
 <body>
