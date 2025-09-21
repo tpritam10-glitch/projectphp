@@ -1,0 +1,162 @@
+/* 2x2 Grid for Add Blog Form */
+.add-blog-form-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 22px;
+}
+.add-blog-form-grid .form-group {
+  margin-bottom: 0;
+}
+.add-blog-form-grid button.add-blog-btn.wide {
+  margin-top: 10px;
+}
+/* Add Blog Card Styles */
+.add-blog-card {
+  max-width: 480px;
+  margin: 40px auto 0 auto;
+  background: linear-gradient(120deg, #968d97 0%, #a50d21 100%);
+  padding: 40px 32px 32px 32px;
+  border-radius: 18px;
+  box-shadow: 0 4px 24px rgba(245,87,108,0.13);
+  color: #fff;
+  position: relative;
+}
+.add-blog-header {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  margin-bottom: 32px;
+}
+.add-blog-header h2 {
+  font-size: 1.7rem;
+  font-weight: 700;
+  margin: 0;
+  letter-spacing: 1px;
+}
+.add-blog-header i {
+  color: #fff200;
+  background: #fff3;
+  border-radius: 50%;
+  padding: 10px;
+  font-size: 1.3rem;
+}
+.add-blog-form {
+  display: flex;
+  flex-direction: column;
+  gap: 22px;
+}
+.form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+}
+.form-group label {
+  font-weight: 600;
+  color: #fff;
+  font-size: 1.08rem;
+  display: flex;
+  align-items: center;
+  gap: 7px;
+}
+.add-blog-form input[type="text"],
+.add-blog-form select {
+  padding: 12px 14px;
+  border-radius: 7px;
+  border: none;
+  font-size: 1rem;
+  background: #fff;
+  color: #2c3e50;
+  box-shadow: 0 1px 4px rgba(44,62,80,0.07);
+  outline: none;
+  transition: box-shadow 0.2s;
+}
+.add-blog-form input[type="text"]:focus,
+.add-blog-form select:focus {
+  box-shadow: 0 2px 8px #58db9355;
+}
+.add-blog-btn.wide {
+  width: 100%;
+  padding: 14px 0;
+  font-size: 1.1rem;
+  border-radius: 8px;
+  background: linear-gradient(90deg, #27ae60 60%, #1abc9c 100%);
+  color: #fff;
+  font-weight: 700;
+  letter-spacing: 1px;
+  box-shadow: 0 2px 8px #27ae6055;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  border: none;
+  cursor: pointer;
+  transition: background 0.2s, box-shadow 0.2s;
+}
+.add-blog-btn.wide:hover {
+  background: linear-gradient(90deg, #1abc9c 60%, #27ae60 100%);
+  box-shadow: 0 4px 16px #27ae6088;
+}
+/* blogs.css - Styles for All Blogs section and buttons */
+
+.blogs-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 24px;
+}
+.blogs-header h2 {
+  margin: 0;
+}
+.add-blog-btn {
+  background: #27ae60;
+  color: #fff;
+  border: none;
+  padding: 10px 24px;
+  border-radius: 6px;
+  font-size: 1rem;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.blogs-table {
+  margin-bottom: 24px;
+}
+
+.status-active {
+  color: #27ae60;
+  font-weight: bold;
+}
+.status-inactive {
+  color: #e74c3c;
+  font-weight: bold;
+}
+.action-link {
+  text-decoration: none;
+  margin-right: 10px;
+  font-weight: 500;
+}
+.action-edit {
+  color: #2980b9;
+}
+.action-delete {
+  color: #e74c3c;
+}
+
+.blogs-pagination {
+  display: flex;
+  justify-content: flex-end;
+  gap: 12px;
+}
+.pagination-btn {
+  background: #bdc3c7;
+  color: #2c3e50;
+  border: none;
+  padding: 8px 18px;
+  border-radius: 5px;
+  font-size: 1rem;
+  cursor: pointer;
+}
+.pagination-btn.next {
+  background: #27ae60;
+  color: #fff;
+}
